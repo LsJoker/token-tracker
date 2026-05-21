@@ -1,0 +1,6 @@
+{
+  "name": "token-tracker",
+  "description": "Track token usage per request and accumulate stats",
+  "version": "1.0.0",
+  "skills": ["token-tracker"]
+}

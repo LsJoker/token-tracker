@@ -1,0 +1,22 @@
+{
+  "name": "token-tracker",
+  "version": "1.0.0",
+  "description": "Track token usage per response and print current/day/lifetime stats.",
+  "author": {
+    "name": "zql"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "hooks": "./hooks.json",
+  "interface": {
+    "displayName": "Token Tracker",
+    "shortDescription": "Track per-turn token usage",
+    "longDescription": "Shows token usage after each prompt: current turn, today total, and lifetime total.",
+    "developerName": "zql",
+    "category": "Productivity",
+    "capabilities": [
+      "Track"
+    ],
+    "brandColor": "#2563EB"
+  }
+}
